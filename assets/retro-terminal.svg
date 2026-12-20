@@ -1,9 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="210" viewBox="0 0 800 210" role="img" aria-labelledby="title description">
 <title id="title">Masoomeh Mokhtari — AI Software Engineer</title><desc id="description">Retro green phosphor computer terminal.</desc>
-<defs><pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 3.5H4" stroke="#010804" stroke-opacity=".22"/></pattern></defs>
+<defs><clipPath id="screen"><rect x="14" y="45" width="772" height="151" rx="3"/></clipPath><linearGradient id="sweep" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#baf4a5" stop-opacity="0"/><stop offset=".5" stop-color="#baf4a5" stop-opacity=".065"/><stop offset="1" stop-color="#baf4a5" stop-opacity="0"/></linearGradient><style>
+.cursor { animation: blink 1.4s step-end infinite; }
+.led { animation: led 3s ease-in-out infinite; }
+.sweep { animation: scan 9s linear infinite; }
+@keyframes blink { 0%,55% { opacity:1 } 56%,100% { opacity:0 } }
+@keyframes led { 0%,100% { opacity:1 } 50% { opacity:.45 } }
+@keyframes scan { from { transform:translateY(-28px) } to { transform:translateY(160px) } }
+@media(prefers-reduced-motion:reduce) { .cursor,.led,.sweep { animation:none } .sweep { display:none } }
+</style><pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 3.5H4" stroke="#010804" stroke-opacity=".22"/></pattern></defs>
 <rect x="1" y="1" width="798" height="208" rx="7" fill="#222a24" stroke="#65736a" stroke-width="2"/>
 <rect x="12" y="12" width="776" height="186" rx="4" fill="#07150d" stroke="#3b5943"/>
 <path d="M12 43H788" stroke="#3b5943"/><g font-family="monospace" font-size="12" fill="#94ad96"><text x="27" y="32">MASOOMEH / HOME</text><text x="770" y="32" text-anchor="end">TERMINAL 01</text></g>
-<g transform="translate(40 65)" shape-rendering="crispEdges"><path fill="#8f9e8d" d="M0 0h116v78H0z"/><path fill="#c0c8b3" d="M4 4h108v70H4z"/><path fill="#414f40" d="M10 10h96v58H10z"/><path fill="#0b2111" d="M14 14h88v50H14z"/><path fill="#b3eb9e" d="M27 29h5v5h5v5h-5v5h-5v-5h5v-5h-5z M44 39h21v5H44z"/><path fill="#83947e" d="M42 78h32v12H42zM26 90h64v5H26z"/><path fill="#adc09f" d="M0 105h116v8H0z"/><path stroke="#5d705e" stroke-width="2" d="M9 109h98"/><rect x="94" y="70" width="5" height="3" fill="#b5f19e"/></g>
-<g font-family="monospace"><text x="190" y="71" font-size="13" fill="#9ab49a">$ whoami</text><text x="190" y="111" font-size="32" font-weight="700" fill="#baf4a5">Masoomeh Mokhtari</text><text x="190" y="143" font-size="19" fill="#d3e8c9">AI Software Engineer</text><text x="190" y="171" font-size="13" fill="#9ab49a">Applied AI / Backend / MLOps</text><rect x="486" y="160" width="8" height="13" fill="#baf4a5"/></g>
-<rect x="12" y="12" width="776" height="186" rx="4" fill="url(#scan)" pointer-events="none"/></svg>
+<g transform="translate(40 65)" shape-rendering="crispEdges"><path fill="#8f9e8d" d="M0 0h116v78H0z"/><path fill="#c0c8b3" d="M4 4h108v70H4z"/><path fill="#414f40" d="M10 10h96v58H10z"/><path fill="#0b2111" d="M14 14h88v50H14z"/><path fill="#b3eb9e" d="M27 29h5v5h5v5h-5v5h-5v-5h5v-5h-5z M44 39h21v5H44z"/><path fill="#83947e" d="M42 78h32v12H42zM26 90h64v5H26z"/><path fill="#adc09f" d="M0 105h116v8H0z"/><path stroke="#5d705e" stroke-width="2" d="M9 109h98"/><rect class="led" x="94" y="70" width="5" height="3" fill="#b5f19e"/></g>
+<g font-family="monospace"><text x="190" y="71" font-size="13" fill="#9ab49a">$ whoami</text><text x="190" y="111" font-size="32" font-weight="700" fill="#baf4a5">Masoomeh Mokhtari</text><text x="190" y="143" font-size="19" fill="#d3e8c9">AI Software Engineer</text><text x="190" y="171" font-size="13" fill="#9ab49a">Applied AI / Backend / MLOps</text><rect class="cursor" x="427" y="160" width="8" height="13" fill="#baf4a5"/></g>
+<rect x="12" y="12" width="776" height="186" rx="4" fill="url(#scan)" pointer-events="none"/><g clip-path="url(#screen)"><rect class="sweep" x="14" y="45" width="772" height="28" fill="url(#sweep)"/></g></svg>
