@@ -117,10 +117,6 @@ Before moving into applied AI, I built fintech dashboards and payment interfaces
   </a>
 </p>
 
-<sub>Language statistics describe repository code, not individual proficiency.</sub>
-
-<sub>Outside work: M.Sc. research in distributed systems, energy-aware task offloading and multi-agent reinforcement learning.</sub>
-
 ---
 
 <p align="center"><code>masoomeh@github:~$</code> <a href="https://github.com/MasoomehMokhtari78?tab=repositories">explore repositories</a> <code>_</code></p>
