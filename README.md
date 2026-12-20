@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="assets/retro-terminal.svg" width="100%" alt="Masoomeh Mokhtari — AI Software Engineer">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/retro-terminal.svg">
+    <img src="assets/retro-terminal-animated.gif" width="100%" alt="Masoomeh Mokhtari — AI Software Engineer">
+  </picture>
 </p>
 
 <p align="center">
