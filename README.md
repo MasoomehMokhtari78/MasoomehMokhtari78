@@ -6,6 +6,10 @@
 </p>
 
 <p align="center">
+  <a href="https://portfolio-eight-amber-55.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit%20website-41664B?style=for-the-badge&amp;labelColor=18271D&amp;logo=firefoxbrowser&amp;logoColor=BAF4A5" alt="Visit my portfolio website"></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/MasoomehMokhtari78?tab=followers"><img src="https://img.shields.io/github/followers/MasoomehMokhtari78?style=flat-square&amp;label=followers&amp;color=41664B&amp;labelColor=18271D" alt="GitHub followers"></a>
   <a href="https://www.npmjs.com/package/react-snippet-ui"><img src="https://img.shields.io/npm/v/react-snippet-ui?style=flat-square&amp;logo=npm&amp;label=react-snippet-ui&amp;color=41664B&amp;labelColor=18271D" alt="Published npm package"></a>
 </p>
@@ -19,6 +23,8 @@ My work often starts away from the code editor: talking to business teams, under
 On the engineering side, I build Python services, integrate LLMs into existing applications, develop retrieval systems, and work with containerized deployments and ML pipelines. I'm particularly interested in the parts of AI engineering that come after getting a model to respond: retrieval quality, evaluation, access control, failure handling and the reliability of the surrounding software.
 
 Before moving into applied AI, I built fintech dashboards and payment interfaces with React and TypeScript. That background still shapes my work today: a useful AI system needs a good interface, a dependable backend and a clear understanding of what its users actually need.
+
+**[Portfolio & case studies](https://portfolio-eight-amber-55.vercel.app)** · [Résumé](https://portfolio-eight-amber-55.vercel.app/resume)
 
 **What I'm working on:** applied AI, business process automation, LLM-powered products and backend systems.
 
