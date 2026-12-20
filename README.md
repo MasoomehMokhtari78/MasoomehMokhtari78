@@ -91,44 +91,15 @@ Before moving into applied AI, I built fintech dashboards and payment interfaces
 
 ## `$ tree projects/`
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/MasoomehMokhtari78/forge-ai"><img src="assets/project-windows/forge-ai.svg" alt="ForgeAI — CODE INTELLIGENCE" width="320"></a>
-<br><strong><a href="https://github.com/MasoomehMokhtari78/forge-ai">ForgeAI</a></strong><br>
-Local-first RAG assistant for exploring codebases, hybrid retrieval and grounded AI answers.<br><sub>Python · FastAPI · pgvector · Ollama</sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/MasoomehMokhtari78/serviceflow"><img src="assets/project-windows/serviceflow.svg" alt="ServiceFlow — OPERATIONS SOFTWARE" width="320"></a>
-<br><strong><a href="https://github.com/MasoomehMokhtari78/serviceflow">ServiceFlow</a></strong><br>
-Multi-tenant operations platform with SQL-grounded metrics and a read-only AI analyst.<br><sub>FastAPI · PostgreSQL · React · TypeScript</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/MasoomehMokhtari78/sentiment-analysis-mlops"><img src="assets/project-windows/sentiment-mlops.svg" alt="Sentiment Analysis MLOps — MODEL PIPELINE" width="320"></a>
-<br><strong><a href="https://github.com/MasoomehMokhtari78/sentiment-analysis-mlops">Sentiment Analysis MLOps</a></strong><br>
-Reproducible ML training, experiment tracking, data versioning and model serving.<br><sub>Python · Prefect · MLflow · DVC · Docker</sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/MasoomehMokhtari78/engineering-growth-kit"><img src="assets/project-windows/engineering-growth-kit.svg" alt="Engineering Growth Kit — DEVELOPER TOOLS" width="320"></a>
-<br><strong><a href="https://github.com/MasoomehMokhtari78/engineering-growth-kit">Engineering Growth Kit</a></strong><br>
-Agent-agnostic workflows, decision records and evidence-driven engineering practices.<br><sub>AI agents · developer workflows · documentation</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/MasoomehMokhtari78/code-snippet-package"><img src="assets/project-windows/react-snippet-ui.svg" alt="react-snippet-ui — PUBLISHED NPM PACKAGE" width="320"></a>
-<br><strong><a href="https://github.com/MasoomehMokhtari78/code-snippet-package">react-snippet-ui</a></strong><br>
-Customizable React component library for code snippets and image export.<br><sub>React · TypeScript · npm</sub><br><a href="https://www.npmjs.com/package/react-snippet-ui">View on npm</a>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/MasoomehMokhtari78?tab=repositories"><img src="assets/project-windows/directory.svg" alt="More repositories — DIRECTORY" width="320"></a>
-<br><strong><a href="https://github.com/MasoomehMokhtari78?tab=repositories">More repositories</a></strong><br>
-Browse experiments, libraries and other software engineering projects.<br><sub>All public repositories</sub>
-</td>
-</tr>
-</table>
+| Name | Description |
+|:---|:---|
+| 📁 [**forge-ai**](https://github.com/MasoomehMokhtari78/forge-ai)<br><sub>Applied AI · Python</sub> | Local-first codebase assistant. Hybrid search with pgvector and PostgreSQL full-text search, read-only agent tools and retrieval evaluation. |
+| 📁 [**serviceflow**](https://github.com/MasoomehMokhtari78/serviceflow)<br><sub>Backend · Full stack</sub> | Multi-tenant restaurant operations software with role-based access, SQL metrics and a read-only AI analyst. |
+| 📁 [**sentiment-analysis-mlops**](https://github.com/MasoomehMokhtari78/sentiment-analysis-mlops)<br><sub>ML infrastructure</sub> | Data versioning with DVC, experiment tracking with MLflow and model serving through FastAPI. |
+| 📁 [**engineering-growth-kit**](https://github.com/MasoomehMokhtari78/engineering-growth-kit)<br><sub>Developer tooling</sub> | Agent-agnostic engineering workflows, decision records and evidence templates for working with coding agents. |
+| 📦 [**react-snippet-ui**](https://github.com/MasoomehMokhtari78/code-snippet-package)<br><sub>React · TypeScript</sub> | React library for displaying and customizing code snippets, with PNG and SVG export. [npm ↗](https://www.npmjs.com/package/react-snippet-ui) |
+
+<sub>5 selected projects · <a href="https://github.com/MasoomehMokhtari78?tab=repositories">Browse all repositories ↗</a></sub>
 
 ## `$ git activity`
 
