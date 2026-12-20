@@ -1,35 +1,36 @@
-# Masoomeh Mokhtari
+<div align="center">
+  <img src="assets/header.svg" alt="Masoomeh Mokhtari — AI and Software Engineer" width="100%">
+</div>
 
-**AI & Software Engineer | Applied AI, Backend & AI Infrastructure**
+I build AI-powered applications and reliable backend systems, connecting software engineering, machine learning and infrastructure. My focus is on practical systems that can be evaluated, maintained and improved beyond the prototype stage.
 
-I build AI-powered applications and reliable software systems, bridging software engineering, machine learning, and infrastructure.
+## Selected projects
 
-My work focuses on turning complex technical and business problems into practical, maintainable software solutions — from AI-assisted workflows and retrieval systems to backend services and ML pipelines.
+<div align="center">
+<a href="https://github.com/MasoomehMokhtari78/forge-ai"><img src="assets/forge-ai.svg" alt="ForgeAI — APPLIED AI" width="49%"></a>
+<a href="https://github.com/MasoomehMokhtari78/serviceflow"><img src="assets/serviceflow.svg" alt="ServiceFlow — BACKEND SYSTEMS" width="49%"></a>
 
-## Featured Projects
+<a href="https://github.com/MasoomehMokhtari78/sentiment-analysis-mlops"><img src="assets/sentiment-analysis-mlops.svg" alt="Sentiment MLOps — ML INFRASTRUCTURE" width="49%"></a>
+<a href="https://github.com/MasoomehMokhtari78/engineering-growth-kit"><img src="assets/engineering-growth-kit.svg" alt="Engineering Growth Kit — AI ENGINEERING TOOLS" width="49%"></a>
 
-| Project | Description |
-|---|---|
-| [ForgeAI](https://github.com/MasoomehMokhtari78/forge-ai) | Local-first AI code intelligence with hybrid retrieval, agentic exploration, and evaluation pipelines. |
-| [ServiceFlow](https://github.com/MasoomehMokhtari78/serviceflow) | Multi-tenant operations platform with deterministic analytics and grounded AI insights. |
-| [Sentiment Analysis MLOps](https://github.com/MasoomehMokhtari78/sentiment-analysis-mlops) | Reproducible machine learning pipeline with experiment tracking, data versioning, and model serving. |
-| [Engineering Growth Kit](https://github.com/MasoomehMokhtari78/engineering-growth-kit) | Agent-agnostic framework for evidence-driven software engineering and technical mentorship. |
-| [react-snippet-ui](https://github.com/MasoomehMokhtari78/code-snippet-package) · [npm](https://www.npmjs.com/package/react-snippet-ui) | Published React component library for customizable code visualization and export. |
+<a href="https://github.com/MasoomehMokhtari78/code-snippet-package"><img src="assets/code-snippet-package.svg" alt="react-snippet-ui — OPEN SOURCE" width="49%"></a>
+</div>
 
-## Technical Focus
+## Technical focus
 
-- **Applied AI:** RAG, LLM applications, AI agents, retrieval evaluation
-- **Software Engineering:** Python, FastAPI, PostgreSQL, TypeScript, React, Next.js
-- **Infrastructure:** Docker, CI/CD, MLflow, DVC, Linux
-- **Research:** Distributed systems, resource allocation, energy-aware task offloading, multi-agent reinforcement learning
+<img src="assets/technical-focus.svg" alt="Applied AI: RAG, retrieval evaluation, LLM applications and agents. Software: Python, FastAPI, PostgreSQL, TypeScript, React, Next.js. Infrastructure: Docker, CI/CD, Linux, MLflow, DVC." width="100%">
 
 ## Research
 
-M.Sc. student in Computer Engineering — Software Engineering  
+**M.Sc. student in Computer Engineering — Software Engineering**  
 Tarbiat Modares University
 
-Researching energy-aware resource allocation and intelligent task offloading in distributed cloud–edge environments.
+Researching energy-aware task offloading and resource allocation in distributed cloud–edge environments, with an interest in multi-agent reinforcement learning.
 
-## Engineering Interests
+---
 
-Building AI systems that are measurable, reliable, maintainable, and useful beyond the prototype stage.
+<div align="center">
+
+[Explore all repositories](https://github.com/MasoomehMokhtari78?tab=repositories) · [Published npm package](https://www.npmjs.com/package/react-snippet-ui)
+
+</div>
