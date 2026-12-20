@@ -1,36 +1,38 @@
-<div align="center">
-  <img src="assets/header.svg" alt="Masoomeh Mokhtari — AI and Software Engineer" width="100%">
-</div>
+# Hi, I'm Masoomeh.
 
-I build AI-powered applications and reliable backend systems, connecting software engineering, machine learning and infrastructure. My focus is on practical systems that can be evaluated, maintained and improved beyond the prototype stage.
+I'm a software engineer working on backend systems and applied AI. I started out in frontend development and gradually moved toward the systems behind the UI.
 
-## Selected projects
+Lately, I've been interested in retrieval, LLM evaluation, and how to make AI applications work reliably outside a demo.
 
-<div align="center">
-<a href="https://github.com/MasoomehMokhtari78/forge-ai"><img src="assets/forge-ai.svg" alt="ForgeAI — APPLIED AI" width="49%"></a>
-<a href="https://github.com/MasoomehMokhtari78/serviceflow"><img src="assets/serviceflow.svg" alt="ServiceFlow — BACKEND SYSTEMS" width="49%"></a>
+I'm also an M.Sc. student in Software Engineering at Tarbiat Modares University, researching energy-aware task offloading in distributed cloud–edge systems.
 
-<a href="https://github.com/MasoomehMokhtari78/sentiment-analysis-mlops"><img src="assets/sentiment-analysis-mlops.svg" alt="Sentiment MLOps — ML INFRASTRUCTURE" width="49%"></a>
-<a href="https://github.com/MasoomehMokhtari78/engineering-growth-kit"><img src="assets/engineering-growth-kit.svg" alt="Engineering Growth Kit — AI ENGINEERING TOOLS" width="49%"></a>
+## What I work with
 
-<a href="https://github.com/MasoomehMokhtari78/code-snippet-package"><img src="assets/code-snippet-package.svg" alt="react-snippet-ui — OPEN SOURCE" width="49%"></a>
-</div>
+[![Python, TypeScript, FastAPI, PostgreSQL, Docker, Linux, React, Next.js and Git](https://skillicons.dev/icons?i=py,ts,fastapi,postgres,docker,linux,react,nextjs,git&perline=9)](https://skillicons.dev)
 
-## Technical focus
+## What I've been building
 
-<img src="assets/technical-focus.svg" alt="Applied AI: RAG, retrieval evaluation, LLM applications and agents. Software: Python, FastAPI, PostgreSQL, TypeScript, React, Next.js. Infrastructure: Docker, CI/CD, Linux, MLflow, DVC." width="100%">
+### [ForgeAI](https://github.com/MasoomehMokhtari78/forge-ai)
 
-## Research
+A local-first tool for understanding codebases. I'm using it to explore hybrid search, bounded AI agents, and how to evaluate retrieval and grounded answers.
 
-**M.Sc. student in Computer Engineering — Software Engineering**  
-Tarbiat Modares University
+<a href="https://github.com/MasoomehMokhtari78/forge-ai#video-walkthrough--visual-tour">
+  <img src="https://raw.githubusercontent.com/MasoomehMokhtari78/forge-ai/main/docs/demo-preview.webp" alt="ForgeAI demo preview" width="640">
+</a>
 
-Researching energy-aware task offloading and resource allocation in distributed cloud–edge environments, with an interest in multi-agent reinforcement learning.
+[Source code](https://github.com/MasoomehMokhtari78/forge-ai) · [Demo and walkthrough](https://github.com/MasoomehMokhtari78/forge-ai#video-walkthrough--visual-tour)
 
----
+### Other projects
 
-<div align="center">
+- [**Engineering Growth Kit**](https://github.com/MasoomehMokhtari78/engineering-growth-kit) — an experiment in using coding agents to learn engineering, not just generate code.
+- [**ServiceFlow**](https://github.com/MasoomehMokhtari78/serviceflow) — a multi-tenant operations platform with a read-only AI analyst and SQL-based metrics.
+- [**Sentiment Analysis MLOps**](https://github.com/MasoomehMokhtari78/sentiment-analysis-mlops) — a project exploring reproducible ML pipelines, experiment tracking and model serving with DVC and MLflow.
+- [**react-snippet-ui**](https://github.com/MasoomehMokhtari78/code-snippet-package) — a React library for displaying and exporting code snippets. [npm package](https://www.npmjs.com/package/react-snippet-ui).
 
-[Explore all repositories](https://github.com/MasoomehMokhtari78?tab=repositories) · [Published npm package](https://www.npmjs.com/package/react-snippet-ui)
+## Currently exploring
 
-</div>
+- LLM evaluation, agent workflows and AI infrastructure
+- Distributed systems and communication-efficient coordination
+- Multi-agent reinforcement learning for cloud–edge computing
+
+[All repositories](https://github.com/MasoomehMokhtari78?tab=repositories)
