@@ -1,111 +1,75 @@
-<h1 align="center">Hi, I'm Masoomeh 👋</h1>
 <p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=21&amp;pause=1800&amp;color=8B5CF6&amp;center=true&amp;vCenter=true&amp;width=460&amp;lines=AI+%26+Software+Engineer;Backend+%26+AI+Infrastructure;Distributed+Systems+Research" alt="AI and Software Engineer">
-  </a>
-</p>
-<p align="center">
-  <a href="https://github.com/MasoomehMokhtari78?tab=followers"><img src="https://img.shields.io/github/followers/MasoomehMokhtari78?style=flat-square&amp;label=Followers&amp;color=8b5cf6" alt="GitHub followers"></a>
-  <a href="https://www.npmjs.com/package/react-snippet-ui"><img src="https://img.shields.io/npm/v/react-snippet-ui?style=flat-square&amp;logo=npm&amp;label=react-snippet-ui&amp;color=8b5cf6" alt="npm package version"></a>
+  <img src="assets/retro-terminal.svg" width="100%" alt="Masoomeh Mokhtari — AI Software Engineer">
 </p>
 
-## About me
+<p align="center">
+  <a href="https://github.com/MasoomehMokhtari78?tab=followers"><img src="https://img.shields.io/github/followers/MasoomehMokhtari78?style=flat-square&amp;label=followers&amp;color=41664B&amp;labelColor=18271D" alt="GitHub followers"></a>
+  <a href="https://www.npmjs.com/package/react-snippet-ui"><img src="https://img.shields.io/npm/v/react-snippet-ui?style=flat-square&amp;logo=npm&amp;label=react-snippet-ui&amp;color=41664B&amp;labelColor=18271D" alt="Published npm package"></a>
+</p>
 
-I started in frontend development and found myself increasingly interested in the systems behind the UI. Now I work on backend engineering, applied AI and automation.
+## `$ cat about.txt`
 
-- Building local-first LLM applications and AI-assisted engineering tools.
-- Exploring retrieval, agent workflows, evaluation and ML infrastructure.
-- M.Sc. student in Software Engineering at Tarbiat Modares University, researching energy-aware task offloading in distributed systems.
+I'm an AI software engineer with 3+ years of software development experience across frontend, backend and deployment.
 
-## Languages & tools
+I work with business teams to identify workflow bottlenecks and build AI-enabled internal tools, analytics applications and automation solutions. My technical work spans Python backend services, LLM integration, retrieval-augmented generation and containerized deployment.
 
-<div align="center">
+I'm also pursuing an M.Sc. in Computer Engineering (Software Engineering) at Tarbiat Modares University and working as a teaching assistant in Distributed Systems.
 
-**Languages & frameworks**
+**Research:** Energy-aware task offloading and resource allocation using multi-agent reinforcement learning in cloud–edge systems.
 
-[![Python, TypeScript, JavaScript, FastAPI, Django, React, Next.js](https://skillicons.dev/icons?i=py,ts,js,fastapi,django,react,nextjs&perline=7)](https://skillicons.dev)
-
-**Infrastructure & data**
-
-[![PostgreSQL, RabbitMQ, Docker, Linux, Git, GitHub Actions](https://skillicons.dev/icons?i=postgres,rabbitmq,docker,linux,git,githubactions&perline=7)](https://skillicons.dev)
-
-</div>
-
-## Featured projects
+## `$ ls skills/`
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-### [ForgeAI](https://github.com/MasoomehMokhtari78/forge-ai)
-
-Local-first code intelligence with hybrid retrieval, bounded agents and grounded answer evaluation.
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=flat-square)
-![Ollama](https://img.shields.io/badge/Ollama-222222?style=flat-square)
-
-</td>
-<td width="50%" valign="top">
-
-### [ServiceFlow](https://github.com/MasoomehMokhtari78/serviceflow)
-
-Multi-tenant operations platform with a read-only AI analyst and deterministic SQL metrics.
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-149ECA?style=flat-square&logo=react&logoColor=white)
-
-</td>
+<td><b>Languages</b></td>
+<td><img src="https://skillicons.dev/icons?i=py" alt="Python" title="Python" width="38" height="38"> <img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" title="TypeScript" width="38" height="38"> <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" title="JavaScript" width="38" height="38"><br><img src="https://img.shields.io/badge/SQL-18271D?style=flat-square&amp;labelColor=18271D&amp;color=18271D" alt="SQL" title="SQL"></td>
 </tr>
 <tr>
-<td valign="top">
-
-### [Sentiment Analysis MLOps](https://github.com/MasoomehMokhtari78/sentiment-analysis-mlops)
-
-Reproducible ML training, data versioning and experiment tracking.
-
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square)
-![DVC](https://img.shields.io/badge/DVC-945DD6?style=flat-square)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-
-</td>
-<td valign="top">
-
-### [Engineering Growth Kit](https://github.com/MasoomehMokhtari78/engineering-growth-kit)
-
-A framework for using coding agents to develop engineering judgment while building software.
-
-![AI](https://img.shields.io/badge/AI-Agents-8B5CF6?style=flat-square)
-![Open Source](https://img.shields.io/badge/Open-Source-3DA639?style=flat-square)
-
-</td>
+<td><b>Applied AI</b></td>
+<td><img src="https://skillicons.dev/icons?i=sklearn" alt="Scikit-learn" title="Scikit-learn" width="38" height="38"><br><img src="https://img.shields.io/badge/LLM%20integration-18271D?style=flat-square&amp;labelColor=18271D&amp;color=18271D" alt="LLM integration" title="LLM integration"> <img src="https://img.shields.io/badge/RAG-18271D?style=flat-square&amp;labelColor=18271D&amp;color=18271D" alt="RAG" title="RAG"> <img src="https://img.shields.io/badge/Embeddings-18271D?style=flat-square&amp;labelColor=18271D&amp;color=18271D" alt="Embeddings" title="Embeddings"> <img src="https://img.shields.io/badge/Vector%20search-18271D?style=flat-square&amp;labelColor=18271D&amp;color=18271D" alt="Vector search" title="Vector search"> <img src="https://img.shields.io/badge/Prompt%20engineering-18271D?style=flat-square&amp;labelColor=18271D&amp;color=18271D" alt="Prompt engineering" title="Prompt engineering"> <img src="https://img.shields.io/badge/Model%20serving-18271D?style=flat-square&amp;labelColor=18271D&amp;color=18271D" alt="Model serving" title="Model serving"></td>
+</tr>
+<tr>
+<td><b>Backend &amp; data</b></td>
+<td><img src="https://skillicons.dev/icons?i=fastapi" alt="FastAPI" title="FastAPI" width="38" height="38"> <img src="https://skillicons.dev/icons?i=django" alt="Django" title="Django" width="38" height="38"> <img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" title="PostgreSQL" width="38" height="38"> <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" title="MySQL" width="38" height="38"> <img src="https://skillicons.dev/icons?i=rabbitmq" alt="RabbitMQ" title="RabbitMQ" width="38" height="38"><br><img src="https://img.shields.io/badge/REST%20APIs-18271D?style=flat-square&amp;labelColor=18271D&amp;color=18271D" alt="REST APIs" title="REST APIs"> <img src="https://img.shields.io/badge/SQLAlchemy-18271D?style=flat-square&amp;labelColor=18271D&amp;color=18271D" alt="SQLAlchemy" title="SQLAlchemy"> <img src="https://img.shields.io/badge/pgvector-18271D?style=flat-square&amp;labelColor=18271D&amp;color=18271D" alt="pgvector" title="pgvector"> <img src="https://img.shields.io/badge/MQTT-18271D?style=flat-square&amp;labelColor=18271D&amp;color=18271D" alt="MQTT" title="MQTT"></td>
+</tr>
+<tr>
+<td><b>DevOps &amp; MLOps</b></td>
+<td><img src="https://skillicons.dev/icons?i=docker" alt="Docker" title="Docker" width="38" height="38"> <img src="https://skillicons.dev/icons?i=linux" alt="Linux" title="Linux" width="38" height="38"> <img src="https://skillicons.dev/icons?i=git" alt="Git" title="Git" width="38" height="38"> <img src="https://skillicons.dev/icons?i=githubactions" alt="GitHub Actions" title="GitHub Actions" width="38" height="38"><br><img src="https://img.shields.io/badge/Docker%20Compose-18271D?style=flat-square&amp;labelColor=18271D&amp;color=18271D" alt="Docker Compose" title="Docker Compose"> <img src="https://img.shields.io/badge/CI%2FCD-18271D?style=flat-square&amp;labelColor=18271D&amp;color=18271D" alt="CI/CD" title="CI/CD"> <img src="https://img.shields.io/badge/Prefect-18271D?style=flat-square&amp;labelColor=18271D&amp;color=18271D" alt="Prefect" title="Prefect"> <img src="https://img.shields.io/badge/MLflow-18271D?style=flat-square&amp;labelColor=18271D&amp;color=18271D" alt="MLflow" title="MLflow"> <img src="https://img.shields.io/badge/DVC-18271D?style=flat-square&amp;labelColor=18271D&amp;color=18271D" alt="DVC" title="DVC"></td>
+</tr>
+<tr>
+<td><b>Frontend</b></td>
+<td><img src="https://skillicons.dev/icons?i=react" alt="React" title="React" width="38" height="38"> <img src="https://skillicons.dev/icons?i=nextjs" alt="Next.js" title="Next.js" width="38" height="38"> <img src="https://skillicons.dev/icons?i=redux" alt="Redux Toolkit" title="Redux Toolkit" width="38" height="38"> <img src="https://skillicons.dev/icons?i=tailwind" alt="Tailwind CSS" title="Tailwind CSS" width="38" height="38"> <img src="https://skillicons.dev/icons?i=materialui" alt="Material UI" title="Material UI" width="38" height="38"> <img src="https://skillicons.dev/icons?i=vite" alt="Vite" title="Vite" width="38" height="38"><br><img src="https://img.shields.io/badge/RTK%20Query-18271D?style=flat-square&amp;labelColor=18271D&amp;color=18271D" alt="RTK Query" title="RTK Query"></td>
+</tr>
+<tr>
+<td><b>Security &amp; testing</b></td>
+<td><img src="https://skillicons.dev/icons?i=pytest" alt="Pytest" title="Pytest" width="38" height="38"> <img src="https://skillicons.dev/icons?i=vitest" alt="Vitest" title="Vitest" width="38" height="38"><br><img src="https://img.shields.io/badge/Authentication-18271D?style=flat-square&amp;labelColor=18271D&amp;color=18271D" alt="Authentication" title="Authentication"> <img src="https://img.shields.io/badge/JWT-18271D?style=flat-square&amp;labelColor=18271D&amp;color=18271D" alt="JWT" title="JWT"> <img src="https://img.shields.io/badge/RBAC-18271D?style=flat-square&amp;labelColor=18271D&amp;color=18271D" alt="RBAC" title="RBAC"> <img src="https://img.shields.io/badge/LLM%20input%20validation-18271D?style=flat-square&amp;labelColor=18271D&amp;color=18271D" alt="LLM input validation" title="LLM input validation"></td>
 </tr>
 </table>
 
-## Project spotlight
+<sub>Hover over individual icons to see their names. Text badges list additional tools and techniques.</sub>
+
+## `$ ls projects/`
+
+| Repository | What it does |
+|:---|:---|
+| [**forge-ai**](https://github.com/MasoomehMokhtari78/forge-ai) | Local-first RAG assistant for codebase understanding, hybrid retrieval and agentic exploration. |
+| [**serviceflow**](https://github.com/MasoomehMokhtari78/serviceflow) | Multi-tenant operations platform with database-grounded AI analytics and deterministic fallback. |
+| [**sentiment-analysis-mlops**](https://github.com/MasoomehMokhtari78/sentiment-analysis-mlops) | Reproducible ML pipeline with data versioning, experiment tracking and model serving. |
+| [**engineering-growth-kit**](https://github.com/MasoomehMokhtari78/engineering-growth-kit) | Framework for developing engineering judgment while working with coding agents. |
+| [**react-snippet-ui**](https://github.com/MasoomehMokhtari78/code-snippet-package) | Published React library for displaying and exporting code snippets. |
+
+## `$ git activity`
 
 <p align="center">
-<a href="https://github.com/MasoomehMokhtari78/forge-ai#video-walkthrough--visual-tour">
-<img src="https://raw.githubusercontent.com/MasoomehMokhtari78/forge-ai/main/docs/demo-preview.webp" alt="ForgeAI demo" width="640">
-</a>
+  <a href="https://github.com/anuraghazra/github-readme-stats"><img width="54%" src="https://github-readme-stats.vercel.app/api?username=MasoomehMokhtari78&amp;show_icons=true&amp;hide_rank=true&amp;bg_color=07150D&amp;title_color=BAF4A5&amp;icon_color=BAF4A5&amp;text_color=D3E8C9&amp;border_color=3B5943" alt="GitHub stats"></a>
+  <a href="https://github.com/anuraghazra/github-readme-stats"><img width="43%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MasoomehMokhtari78&amp;layout=compact&amp;bg_color=07150D&amp;title_color=BAF4A5&amp;text_color=D3E8C9&amp;border_color=3B5943" alt="Languages in public repositories"></a>
 </p>
-<p align="center"><a href="https://github.com/MasoomehMokhtari78/forge-ai#video-walkthrough--visual-tour">Watch the ForgeAI walkthrough</a> · <a href="https://github.com/MasoomehMokhtari78/code-snippet-package">My React library</a></p>
+<p align="center">
+  <a href="https://github.com/DenverCoder1/github-readme-streak-stats"><img width="80%" src="https://streak-stats.demolab.com/?user=MasoomehMokhtari78&amp;background=07150D&amp;border=3B5943&amp;stroke=3B5943&amp;ring=BAF4A5&amp;fire=BAF4A5&amp;currStreakNum=BAF4A5&amp;sideNums=D3E8C9&amp;currStreakLabel=BAF4A5&amp;sideLabels=D3E8C9&amp;dates=9AB49A" alt="GitHub contribution streak"></a>
+</p>
 
-## GitHub stats
+<sub>Language statistics describe repository code, not individual proficiency.</sub>
 
-<div align="center">
-<a href="https://github.com/anuraghazra/github-readme-stats">
-<img width="55%" src="https://github-readme-stats.vercel.app/api?username=MasoomehMokhtari78&amp;show_icons=true&amp;hide_rank=true&amp;theme=transparent&amp;title_color=8b5cf6&amp;icon_color=8b5cf6&amp;hide_border=true" alt="GitHub statistics">
-</a>
-<a href="https://github.com/anuraghazra/github-readme-stats">
-<img width="39%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MasoomehMokhtari78&amp;layout=compact&amp;theme=transparent&amp;title_color=8b5cf6&amp;hide_border=true" alt="Languages in public repositories">
-</a>
+---
 
-<a href="https://github.com/DenverCoder1/github-readme-streak-stats">
-<img width="80%" src="https://streak-stats.demolab.com/?user=MasoomehMokhtari78&amp;theme=transparent&amp;hide_border=true&amp;ring=8b5cf6&amp;fire=8b5cf6&amp;currStreakLabel=8b5cf6" alt="Contribution streak">
-</a>
-</div>
-
-<sub>Language statistics reflect public repository code, not proficiency.</sub>
-
-<p align="center"><a href="https://github.com/MasoomehMokhtari78?tab=repositories">Explore all repositories →</a></p>
+<p align="center"><code>masoomeh@github:~$</code> <a href="https://github.com/MasoomehMokhtari78?tab=repositories">explore repositories</a> <code>_</code></p>
